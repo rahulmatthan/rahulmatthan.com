@@ -8,7 +8,7 @@
 {{ end }}
 
 <div class="book-list">
-    {{ range site.Data.books }}
+    {{ range hugo.Data.books }}
     <article class="book" id="{{ .title | urlize }}">
         <div class="book-cover">
             <img src="{{ .cover }}" alt="Cover of {{ .title }}: {{ .subtitle }}" loading="lazy">
