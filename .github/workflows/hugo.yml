@@ -33,7 +33,7 @@ jobs:
         # Pinned to a full SHA (v2) so a moving tag can't break the build.
         uses: peaceiris/actions-hugo@dc99976453b04b1029527154fc04fef80a4a49cf
         with:
-          hugo-version: 'latest'
+          hugo-version: '0.165.0'  # pinned: 0.173 removed languageCode (build broke 23 Dec 2026)
           extended: true
 
       - name: Build
